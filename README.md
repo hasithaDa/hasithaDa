@@ -113,7 +113,7 @@ Working on the development and maintenance of the Lucky1 lottery platform.
 
 <br/><br/>
 
-<img src="./profile/streak.svg" width="70%" alt="GitHub Streak" />
+<img src="https://raw.githubusercontent.com/hasithaDa/hasithaDa/main/profile/streak.svg" width="70%" alt="GitHub Streak" />
 
 </div>
 
@@ -122,9 +122,11 @@ Working on the development and maintenance of the Lucky1 lottery platform.
 ## 🏆 GitHub Achievements
 
 <div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=hasithaDa&theme=tokyonight&no-frame=true&no-bg=true&column=6" width="100%" alt="GitHub Trophies" />
-
+  <img
+    src="https://github-profile-trophy-fork-two.vercel.app/?username=hasithaDa&theme=tokyonight&no-frame=true&no-bg=true&column=6"
+    width="100%"
+    alt="GitHub Trophies"
+  />
 </div>
 
 ---
