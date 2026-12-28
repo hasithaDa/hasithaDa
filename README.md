@@ -1,96 +1,160 @@
-<p align="center" ><img  src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 100px></p>
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?                                                                          
-    font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Hi,+I'm+Hasitha+Darshana&hearts;++;Self-taught+Full-                                       
-     Stack+Developer,;IT+Undergraduate+Student,;Active+Learner/Researcher,;Mobile+App+Developer,;Love+to+learn+new+stuffs..<3">
-  </a>
+
+<div align="center">
+
+<img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="100px" />
+
+# Hi 👋, I'm Hasitha Darshana
+
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=23&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&height=100&lines=Full+Stack+Software+Engineer;React+%7C+NestJS+Developer;Backend+%26+Cloud+Enthusiast;Always+Learning+New+Technologies" alt="Typing SVG" />
+</a>
+
+### Full Stack Software Engineer | Sri Lanka 🇱🇰
+
+<img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-brightgreen" />
+<img src="https://img.shields.io/badge/Location-Sri%20Lanka-success" />
+<img src="https://img.shields.io/badge/Open%20To-Opportunities-blue" />
+
+<img src="https://komarev.com/ghpvc/?username=hasithaDa&label=Profile%20Views&color=0e75b6&style=flat" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a passionate Full Stack Software Engineer from Sri Lanka with experience in developing and maintaining modern web applications and business solutions.
+
+- 💻 Experienced in Full Stack Web Development.
+- 🌱 Currently improving my skills in React, NestJS, Spring Boot and .NET.
+- 🚀 Interested in Backend Development, Cloud Technologies and System Architecture.
+- 🛠️ Experienced with REST APIs, databases and application deployment.
+- ☁️ Exploring AWS, Azure, Docker and DevOps.
+- 🎯 Focused on continuous learning and solving real-world problems.
+- 🤝 Interested in collaborating on innovative software projects.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=js,ts,java,python,cs,php,cpp,c" />
 </p>
 
-<h3 align="center">Passionate IT Student | Full-stack Web Developer </h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Web%20Development-brightgreen" />
-  <img src="https://img.shields.io/badge/Lives-Sri%20Lanka-success" />
-  <img src="https://img.shields.io/badge/Languages-English%20%26%20Sinhala-brightgreen" />
+### Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,bootstrap,tailwind" />
 </p>
 
-<p align="center">
-  <a href="https://twitter.com/hasithada" target="blank"><img src="https://img.shields.io/twitter/follow/hasithada?logo=twitter&style=for-the-badge" alt="hasithada" /></a>
+### Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,dotnet,laravel" />
 </p>
 
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=hasithada&label=Profile%20views&color=0e75b6&style=flat" alt="hasithada" />
+### Databases & Caching
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,redis,firebase" />
+</p>
+
+### Cloud & DevOps
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,gitlab,linux" />
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,postman,idea,figma" />
 </p>
 
 ---
 
-<table align="center">
-  <tr border="none">
-  <td width="50%" align="left">
-  
-  - 🎓 I’m an Undergraduate at **RUSL**
-  
-  - 🌱 I’m currently learning **MERN**
-  
-  - 👨‍💻 All of my projects are available at [hasithaDa](https://github.com/hasithaDa)
-  
-  - 📝 I regularly write articles on [Medium](https://medium.com/@hamdhasitha)
-  
-  - 💬 Ask me about **React, Python, Java, PHP**
-  
-  - 📫 How to reach me **[hasitha.live](https://hasitha.live/)**
+## 💼 Professional Experience
 
-</td>
-<td width="50%" align="center">
-  <img align="center" alt="Coding" width="450" src="https://repository-images.githubusercontent.com/588181932/e36ec678-7984-4cdd-8e4c-a3932772ff8e"> 
-</td>
-</tr>
-</table>
+**Associate Full Stack Software Engineer**
 
-## 🛠️ Skills
+Working on the development and maintenance of the Lucky1 lottery platform.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=dart,java,python,c,cpp,cs,js,php,ts,go" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,spring,laravel,bootstrap,react,dotnet,express,nodejs,nextjs" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=firebase,mysql,mongodb,postgresql,sqlite" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,postman,azure" />
-</p>
+- Developing frontend features using React.js.
+- Building and maintaining backend services using NestJS.
+- Working with MySQL and Redis databases.
+- Supporting AWS-based application infrastructure.
+- Performing debugging, bug fixing and system maintenance.
+- Collaborating on application deployment and integration.
 
-## 📊 GitHub Stats
-<p align="center">
-<table align="center">
-<tr border="none">
-<td width="50%" align="center">
-  
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=hasithada&theme=dark&hide_border=false&show_icons=true&locale=en" alt="hasithada" />
-  <br></br>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=hasithada&&theme=dark&hide_border=false" alt="hasithada" />
-  
-</td>
+**Technologies:** React.js, NestJS, MySQL, Redis, AWS, Git.
 
-<td width="50%" align="center">
+---
 
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hasithada&&theme=dark&hide_border=falseshow_icons=true&locale=en&layout=compact" alt="hasithada" />
-  
- </td>
-</tr>
-</table>
+## 📊 GitHub Statistics
 
+<div align="center">
 
-## 🌐 Let's Connect!
+<img src="./profile/stats.svg" width="49%" alt="GitHub Statistics" />
+<img src="./profile/top-langs.svg" width="49%" alt="Top Languages" />
 
-  <p align="left">
-    <a href="https://www.twitter.com/hasithada" target="blank"><img src="https://skillicons.dev/icons?i=twitter" alt="Twitter" height="30"/></a> &nbsp;
-    <a href="https://www.linkedin.com/in/hasitha-da/" target="blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="30" /></a> &nbsp;
-    <a href="https://www.instagram.com/hasithadar" target="blank"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" height="30"/></a>
-  </p>
+<br/><br/>
 
-</p>        
+<img src="./profile/streak.svg" width="70%" alt="GitHub Streak" />
 
+</div>
 
+---
 
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=hasithaDa&theme=tokyonight&no-frame=true&no-bg=true&column=6" width="100%" alt="GitHub Trophies" />
+
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hasithaDa&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph" />
+
+</div>
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/hasitha-da/">
+<img src="https://skillicons.dev/icons?i=linkedin" width="45" />
+</a>
+&nbsp;
+<a href="https://github.com/hasithaDa">
+<img src="https://skillicons.dev/icons?i=github" width="45" />
+</a>
+&nbsp;
+<a href="https://www.instagram.com/hasithadar">
+<img src="https://skillicons.dev/icons?i=instagram" width="45" />
+</a>
+
+<br/><br/>
+
+**Let's connect, collaborate and build something amazing! 🚀**
+
+</div>
+
+---
+
+<div align="center">
+
+### 💙 Thanks for visiting my profile!
+
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+
+</div>
