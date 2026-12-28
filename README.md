@@ -96,8 +96,20 @@ Working on the development and maintenance of the Lucky1 lottery platform.
 
 <div align="center">
 
-<img src="./profile/stats.svg" width="49%" alt="GitHub Statistics" />
-<img src="./profile/top-langs.svg" width="49%" alt="Top Languages" />
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/hasithaDa/hasithaDa/main/profile/stats.svg"
+    width="49%"
+    alt="GitHub Statistics"
+  />
+</p>
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/hasithaDa/hasithaDa/main/profile/top-langs.svg"
+    width="49%"
+    alt="Top Languages"
+  />
+</p>
 
 <br/><br/>
 
