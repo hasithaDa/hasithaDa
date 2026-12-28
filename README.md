@@ -119,14 +119,14 @@ Working on the development and maintenance of the Lucky1 lottery platform.
 
 ---
 
-## 🏆 GitHub Achievements
+<!-- ## 🏆 GitHub Achievements
 
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/hasithaDa/hasithaDa/main/profile/trophy.svg"
     alt="GitHub Trophies"
   />
-</p>
+</p> -->
 
 ---
 
