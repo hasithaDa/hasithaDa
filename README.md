@@ -113,7 +113,7 @@ Working on the development and maintenance of the Lucky1 lottery platform.
 
 <br/><br/>
 
-<!-- <img src="./profile/streak.svg" width="70%" alt="GitHub Streak" /> -->
+<img src="./profile/streak.svg" width="70%" alt="GitHub Streak" />
 
 </div>
 
