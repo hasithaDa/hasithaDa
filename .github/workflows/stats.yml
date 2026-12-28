@@ -1,44 +1,33 @@
 
-name: Update GitHub Profile Stats
+name: Update GitHub Streak Stats
 
 on:
-  schedule:
-    - cron: "0 0 * * *"
   workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * *"
 
 permissions:
   contents: write
 
 jobs:
-  update-stats:
+  build:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate GitHub Stats
-        uses: stats-organization/github-readme-stats-action@v2
+      - name: Generate streak stats
+        uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          card: stats
-          options: username=hasithaDa&show_icons=true&theme=tokyonight&hide_border=true
-          path: profile/stats.svg
+          options: user=hasithaDa&theme=tokyonight&hide_border=true&disable_animations=true
+          path: profile/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
 
-      - name: Generate Top Languages
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=hasithaDa&layout=compact&langs_count=8&theme=tokyonight&hide_border=true
-          path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
-      - name: Commit generated cards
+      - name: Commit streak stats
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
-          git commit -m "Update GitHub profile statistics" || exit 0
+          git add profile/streak.svg
+          git commit -m "Update streak stats" || exit 0
           git push
