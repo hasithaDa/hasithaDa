@@ -10,26 +10,29 @@ permissions:
   contents: write
 
 jobs:
-  update-stats:
+  build:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Create profile directory
+        run: mkdir -p profile
+
       - name: Generate GitHub Stats
-        uses: readme-tools/github-readme-stats-action@v1
+        uses: soulteary/github-readme-stats-action@v1.0.0
         with:
           card: stats
-          options: username=hasithaDa&show_icons=true&theme=tokyonight&hide_border=true
+          options: 'username=hasithaDa&show_icons=true&theme=tokyonight&hide_border=true'
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate Top Languages
-        uses: readme-tools/github-readme-stats-action@v1
+        uses: soulteary/github-readme-stats-action@v1.0.0
         with:
           card: top-langs
-          options: username=hasithaDa&layout=compact&langs_count=8&theme=tokyonight&hide_border=true
+          options: 'username=hasithaDa&layout=compact&langs_count=8&theme=tokyonight&hide_border=true'
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
